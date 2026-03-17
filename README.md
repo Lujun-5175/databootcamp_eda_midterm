@@ -1,7 +1,3 @@
-下面是一份**适合 GitHub 的 README.md**，结构简洁、符合课程要求，也方便别人复现你的项目。你可以直接复制到仓库里使用。
-
----
-
 # NYC Payroll EDA: Compensation, Overtime, and High-Pay Prediction
 
 ## Project Overview
