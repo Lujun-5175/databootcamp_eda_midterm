@@ -108,17 +108,14 @@ Employees with total compensation above the dataset median are labeled as **1**,
 Two models were implemented:
 
 * **Logistic Regression**
-* **Random Forest**
 
 ### Evaluation Metrics
 
 Models were evaluated using:
 
-* Accuracy
 * Precision
 * Recall
 * F1-score
-* Confusion Matrix
 
 Random Forest was also used to examine **feature importance**, helping identify which factors most strongly influence high compensation.
 
